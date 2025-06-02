@@ -8,20 +8,17 @@ output: html_document
 
 # Data Visualization Challenge "Powering the Future: Visualizing Electric Vehicle Trends in Washington State": Dashboard Report
 
-This is the data dashboard challenge for the Spring 2025 BIS 412 Advanced Data Visualization course at the University of Washington Bothell. The challenge explores electric vehicle data from Washington State to visualizethe spread and growth of electric vehicle adoption across Washington State.
-
+This is the data dashboard challenge for the Spring 2025 BIS 412 Advanced Data Visualization course at the University of Washington Bothell. The challenge explores electric vehicle data from Washington State to visualize the spread and growth of electric vehicle adoption across Washington State.
 
 ## Overview
 
-The current dashboard for the data visualization challenge project has been created by Team INSERT_TEAM_NAME_HERE, that consists of the following students:
+The current dashboard for the data visualization challenge project has been created by Cool Team, that consists of the following students:
 
-- ~~Leonardo~~: 1st STUDENT FIRSTNAME LASTNAME 
+- Amrit Kaur
 
-- ~~Raphael~~: 2nd STUDENT FIRSTNAME LASTNAME
+- Gabriela Marroquin
 
-- ~~Michelangelo~~: 3rd STUDENT FIRSTNAME LASTNAME
-
-- ~~Donatello~~: 4th STUDENT FIRSTNAME LASTNAME
+- Axel Madsen
 
 
 ## Dashboard Description
