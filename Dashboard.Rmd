@@ -1,11 +1,8 @@
 ---
 title: "Dasboard"
-author: "Amrit Kaur"
+author: "Amrit Kaur, Gabriela Marroquin, Axel Madsen"
 date: "2025-05-21"
-output:
-  flexdashboard::flex_dashboard:
-    orientation: rows
-    vertical_layout: fill
+output: html_document
 runtime: shiny
 ---
 
@@ -18,14 +15,45 @@ library(plotly)
 library(readr)
 
 # Load your data
-ev_pop <- read_csv("Electric_Vehicle_Population_Data.csv")
+ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
+ev_county <-read_csv("Electric_Vehicle_Population_Size_History_By_County.csv")
+ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
+
 ```
 
+## Overview
 
-## R Markdown
+This dashboard visualizes trends in the adoption of electric vehicles (EVs) across Washington State.
 
+# Chart 1: BEV vs PHEV
 
+```{r load data, include = FALSE}
 
-## Including Plots
+# Chart 2: Time series growth
+ev_time <- ev_size_history %>%
+  clean_names() %>%
+  mutate(
+    date = mdy(date)
+  )
 
+# Plot using ggplot2
+
+ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
+  geom_line(color = "#0072B2", size = 1.2) +
+  geom_point(color = "#D55E00", size = 2) +
+  labs(
+    title = "Growth of Electric Vehicles Over Time",
+    x = "Year",
+    y = "Total EVs"
+  ) +
+  theme_minimal(base_size = 14) +
+  theme(
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
+```
+
+# Chart 3:
+
+# Chart 4:
 
