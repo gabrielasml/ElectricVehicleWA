@@ -1,5 +1,5 @@
 ---
-title: 'UW Bothell Spring 2025 BIS 412A PROJECT TEAM: COOL TEAM'
+title: 'UW Bothell Spring 2025 BIS 412A PROJECT TEAM: COOL NAME'
 author: 'UW Bothell Spring 2025 BIS 412A STUDENTS: AMRIT KAUR, GABRIELA MARROQUIN, AXEL MADSEN'
 date: "2025-05-21"
 output: html_document
@@ -12,7 +12,7 @@ This is the data dashboard challenge for the Spring 2025 BIS 412 Advanced Data V
 
 ## Overview
 
-The current dashboard for the data visualization challenge project has been created by Cool Team, that consists of the following students:
+The current dashboard for the data visualization challenge project has been created by Cool Name, that consists of the following students:
 
 - Amrit Kaur
 
@@ -25,13 +25,13 @@ The current dashboard for the data visualization challenge project has been crea
 
 Out dashboard consists of 4 visualization charts. Here is the short description of each of these charts:
 
-CHART 1: DESCRIPTION HERE. This chart has been primarily created by Leonardo.
+CHART 1: DESCRIPTION HERE. This chart has been primarily created by Axel.
 
-CHART 2: DESCRIPTION HERE. This chart has been primarily created by Raphael.
+CHART 2: DESCRIPTION HERE. This chart has been primarily created by Amrit.
 
-CHART 3: DESCRIPTION HERE. This chart has been primarily created by Michelangelo.
+CHART 3: DESCRIPTION HERE. This chart has been primarily created by Gabriela.
 
-CHART 4: DESCRIPTION HERE. This chart has been primarily created by Donatello.
+CHART 4: DESCRIPTION HERE. This chart has been primarily created by the whole team.
 
 
 ## Team Roles
