@@ -27,30 +27,28 @@ This dashboard visualizes trends in the adoption of electric vehicles (EVs) acro
 
 # Chart 1: BEV vs PHEV
 
-```{r load data, echo = FALSE}
-
 # Chart 2: Time series growth
-ev_time <- ev_size_history %>%
-  clean_names() %>%
-  mutate(
-    date = mdy(date)
-  )
 
-# Plot using ggplot2
+```{r load data, echo = FALSE}
+renderPlot({
+  ev_time <- ev_size_history %>%
+    clean_names() %>%
+    mutate(date = mdy(date))
 
-ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
-  geom_line(color = "#0072B2", size = 1.2) +
-  geom_point(color = "#D55E00", size = 2) +
-  labs(
-    title = "Growth of Electric Vehicles Over Time",
-    x = "Year",
-    y = "Total EVs"
-  ) +
-  theme_minimal(base_size = 14) +
-  theme(
-    plot.title = element_text(face = "bold", hjust = 0.5),
-    axis.text.x = element_text(angle = 45, hjust = 1)
-  )
+  ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
+    geom_line(color = "#0072B2", size = 1.2) +
+    geom_point(color = "#D55E00", size = 2) +
+    labs(
+      title = "Growth of Electric Vehicles Over Time",
+      x = "Year",
+      y = "Total EVs"
+    ) +
+    theme_minimal(base_size = 14) +
+    theme(
+      plot.title = element_text(face = "bold", hjust = 0.5),
+      axis.text.x = element_text(angle = 45, hjust = 1)
+    )
+})
 ```
 
 # Chart 3:
