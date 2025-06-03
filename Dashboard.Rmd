@@ -44,14 +44,14 @@ ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
 
 # Chart 2: Time series growth
 
-```{r load data, echo = FALSE}
-renderPlot({
+```{r ev_growth, echo = FALSE}
+
   ev_time <- ev_size_history %>%
     clean_names() %>%
     mutate(date = mdy(date))
 
   ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
-    geom_line(color = "#0072B2", size = 1.2) +
+    geom_line(color = "#0072B2", linewidth = 1.2) +
     geom_point(color = "#D55E00", size = 2) +
     labs(
       title = "Growth of Electric Vehicles Over Time",
@@ -63,7 +63,6 @@ renderPlot({
       plot.title = element_text(face = "bold", hjust = 0.5),
       axis.text.x = element_text(angle = 45, hjust = 1)
     )
-})
 ```
 
 # Chart 3:
