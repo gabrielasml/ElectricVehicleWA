@@ -14,7 +14,7 @@ library(ggplot2)
 library(plotly)
 library(readr)
 
-# Load your data
+# Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
 ev_county <-read_csv("Electric_Vehicle_Population_Size_History_By_County.csv")
 ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
@@ -27,7 +27,7 @@ This dashboard visualizes trends in the adoption of electric vehicles (EVs) acro
 
 # Chart 1: BEV vs PHEV
 
-```{r load data, include = FALSE}
+```{r load data, echo = FALSE}
 
 # Chart 2: Time series growth
 ev_time <- ev_size_history %>%
