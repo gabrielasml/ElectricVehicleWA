@@ -120,6 +120,10 @@ August 31 2024,San Bernardino,CA,Passenger,6,1,7,299,306,2.29
 March 31 2022,Harrison,MS,Passenger,2,0,2,54,56,3.57
 May 31 2024,Placer,CA,Passenger,2,0,2,70,72,2.78
 December 31 2023,Okaloosa,FL,Passenger,0,2,2,100,102,1.96
+<<<<<<< HEAD
+=======
+April 30 2020,Garfield,WA,Truck,0,0,0,966,966,0.00
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 July 31 2024,Whitman,WA,Passenger,241,131,372,21932,22304,1.67
 May 31 2023,Washington,OR,Passenger,2,0,2,294,296,0.68
 November 30 2024,Meade,KY,Passenger,1,0,1,18,19,5.26
@@ -542,6 +546,10 @@ May 31 2024,Medina,TX,Passenger,1,0,1,5,6,16.67
 January 31 2019,Yakima,WA,Passenger,84,100,184,164881,165065,0.11
 June 30 2020,Jefferson,WA,Passenger,237,140,377,24768,25145,1.50
 October 31 2024,Fresno,CA,Passenger,0,1,1,117,118,0.85
+<<<<<<< HEAD
+=======
+November 30 2024,Duval,FL,Passenger,2,1,3,200,203,1.48
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 September 30 2024,Churchill,NV,Passenger,0,1,1,35,36,2.78
 July 31 2022,,,Passenger,5,3,8,337,345,2.32
 March 31 2021,Anchorage,AK,Passenger,1,0,1,156,157,0.64
@@ -5078,6 +5086,10 @@ November 30 2022,Kings,NY,Passenger,1,0,1,60,61,1.64
 May 31 2018,Norfolk,VA,Passenger,1,2,3,328,331,0.91
 April 30 2021,Carroll,NH,Passenger,0,1,1,3,4,25.00
 January 31 2021,Deschutes,OR,Passenger,2,0,2,149,151,1.32
+<<<<<<< HEAD
+=======
+February 28 2019,Skamania,WA,Truck,0,0,0,3992,3992,0.00
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 January 31 2025,Alameda,CA,Passenger,8,1,9,150,159,5.66
 July 31 2019,Goochland,VA,Passenger,1,1,2,270,272,0.74
 May 31 2018,Island,WA,Truck,0,0,0,20858,20858,0.00
@@ -6410,6 +6422,10 @@ July 31 2023,Okanogan,WA,Truck,7,0,7,16391,16398,0.04
 April 30 2019,Deschutes,OR,Passenger,3,0,3,169,172,1.74
 October 31 2022,New London,CT,Passenger,2,4,6,204,210,2.86
 July 31 2019,DeKalb,GA,Passenger,1,0,1,84,85,1.18
+<<<<<<< HEAD
+=======
+January 31 2022,Essex,MA,Passenger,1,0,1,22,23,4.35
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 April 30 2017,Whitman,WA,Passenger,9,19,28,21956,21984,0.13
 January 31 2022,Chelan,WA,Passenger,421,118,539,54536,55075,0.98
 July 31 2023,Doña Ana,NM,Passenger,1,0,1,17,18,5.56
@@ -7563,6 +7579,10 @@ August 31 2021,Allegheny,PA,Passenger,2,1,3,78,81,3.70
 February 28 2017,Polk,FL,Passenger,1,0,1,68,69,1.45
 June 30 2018,Pend Oreille,WA,Truck,0,0,0,5684,5684,0.00
 January 31 2025,Mason,WA,Passenger,772,304,1076,45763,46839,2.30
+<<<<<<< HEAD
+=======
+August 31 2023,Lexington,SC,Passenger,1,0,1,19,20,5.00
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 February 28 2022,Plaquemines,LA,Passenger,0,1,1,20,21,4.76
 May 31 2021,Kootenai,ID,Passenger,0,1,1,221,222,0.45
 October 31 2022,Ferry,WA,Passenger,24,4,28,4366,4394,0.64
@@ -8833,6 +8853,10 @@ June 30 2022,Middlesex,NJ,Passenger,1,0,1,25,26,3.85
 November 30 2019,Clackamas,OR,Passenger,2,1,3,229,232,1.29
 March 31 2021,Wichita,TX,Passenger,1,0,1,43,44,2.27
 November 30 2024,Richmond,VA,Passenger,1,0,1,8,9,11.11
+<<<<<<< HEAD
+=======
+April 30 2020,Lincoln,WA,Truck,0,0,0,4619,4619,0.00
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 November 30 2022,Grays Harbor,WA,Passenger,242,161,403,48560,48963,0.82
 April 30 2023,Providence,RI,Passenger,1,0,1,21,22,4.55
 October 31 2022,Louisa,VA,Passenger,0,1,1,2,3,33.33
@@ -12036,6 +12060,10 @@ September 30 2019,Clark,NV,Passenger,5,3,8,757,765,1.05
 June 30 2023,Columbia,OR,Passenger,1,0,1,17,18,5.56
 May 31 2023,Snohomish,WA,Truck,161,0,161,121421,121582,0.13
 November 30 2022,Geary,KS,Passenger,1,0,1,86,87,1.15
+<<<<<<< HEAD
+=======
+February 28 2025,Carroll,MD,Passenger,0,1,1,9,10,10.00
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 July 31 2020,Pacific,WA,Passenger,33,33,66,15745,15811,0.42
 August 31 2023,Marion,IN,Passenger,1,0,1,35,36,2.78
 February 28 2019,Klamath,OR,Passenger,1,0,1,43,44,2.27
@@ -12182,6 +12210,43 @@ June 30 2022,Mohave,AZ,Passenger,1,0,1,62,63,1.59
 April 30 2022,Boulder,CO,Passenger,2,0,2,47,49,4.08
 September 30 2022,Maricopa,AZ,Passenger,19,3,22,1164,1186,1.85
 September 30 2018,Pierce,WA,Truck,0,0,0,138360,138360,0.00
+<<<<<<< HEAD
+=======
+November 30 2020,Deschutes,OR,Passenger,2,0,2,151,153,1.31
+October 31 2022,Hudson,NJ,Passenger,3,0,3,41,44,6.82
+June 30 2020,Clallam,WA,Truck,1,0,1,21753,21754,0.00
+March 31 2022,Wilson,NC,Passenger,1,0,1,1,2,50.00
+September 30 2020,Grant,WA,Passenger,67,81,148,65532,65680,0.23
+June 30 2020,Salt Lake,UT,Passenger,1,1,2,219,221,0.90
+October 31 2017,Pima,AZ,Passenger,1,1,2,445,447,0.45
+October 31 2017,Northampton,PA,Passenger,0,1,1,67,68,1.47
+October 31 2023,Baltimore,MD,Passenger,1,0,1,74,75,1.33
+November 30 2020,Sacramento,CA,Passenger,2,1,3,272,275,1.09
+January 31 2023,Okanogan,WA,Truck,2,0,2,16416,16418,0.01
+February 28 2021,Anchorage,AK,Passenger,1,0,1,155,156,0.64
+June 30 2024,Kauai,HI,Passenger,0,1,1,20,21,4.76
+September 30 2024,Kings,CA,Passenger,4,1,5,240,245,2.04
+January 31 2021,Suffolk,MA,Passenger,0,2,2,36,38,5.26
+December 31 2020,Williamson,TX,Passenger,0,2,2,161,163,1.23
+May 31 2024,Arlington,VA,Passenger,5,0,5,119,124,4.03
+July 31 2017,Yakima,WA,Truck,0,0,0,57458,57458,0.00
+June 30 2018,Shelby,TN,Passenger,0,1,1,108,109,0.92
+May 31 2017,Skamania,WA,Passenger,9,7,16,8528,8544,0.19
+March 31 2018,Skamania,WA,Truck,0,0,0,3927,3927,0.00
+August 31 2024,Clark,NV,Passenger,9,2,11,458,469,2.35
+December 31 2020,Portsmouth,VA,Passenger,0,1,1,75,76,1.32
+October 31 2023,Hoke,NC,Passenger,1,0,1,77,78,1.28
+February 28 2022,San Luis Obispo,CA,Passenger,1,1,2,72,74,2.70
+January 31 2020,Douglas,WA,Passenger,69,39,108,28352,28460,0.38
+September 30 2018,Hamilton,IN,Passenger,1,0,1,48,49,2.04
+January 31 2022,San Francisco,CA,Passenger,2,2,4,105,109,3.67
+February 28 2021,Richland,SC,Passenger,0,1,1,141,142,0.70
+December 31 2020,Mercer,NJ,Passenger,0,1,1,11,12,8.33
+January 31 2024,Onslow,NC,Passenger,0,1,1,138,139,0.72
+November 30 2023,Harnett,NC,Passenger,4,1,5,147,152,3.29
+August 31 2024,Maui,HI,Passenger,2,0,2,17,19,10.53
+May 31 2023,Atlantic,NJ,Passenger,1,0,1,8,9,11.11
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 August 31 2023,Jefferson,WA,Truck,11,0,11,9322,9333,0.12
 August 31 2022,Lewis,WA,Truck,0,0,0,26292,26292,0.00
 January 31 2023,Kern,CA,Passenger,1,1,2,222,224,0.89
@@ -12606,6 +12671,10 @@ June 30 2022,Hawaii,HI,Passenger,1,0,1,49,50,2.00
 June 30 2021,Montgomery,PA,Passenger,1,0,1,27,28,3.57
 July 31 2017,Fulton,GA,Passenger,1,0,1,116,117,0.85
 August 31 2023,Columbia,GA,Passenger,1,0,1,82,83,1.20
+<<<<<<< HEAD
+=======
+November 30 2020,Lewis,WA,Truck,0,0,0,26547,26547,0.00
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 January 31 2024,Albemarle,VA,Passenger,3,0,3,18,21,14.29
 May 31 2020,Bucks,PA,Passenger,1,0,1,26,27,3.70
 February 29 2024,Wahkiakum,WA,Passenger,34,23,57,3058,3115,1.83
@@ -24367,6 +24436,30 @@ January 31 2024,Lexington,SC,Passenger,1,0,1,19,20,5.00
 August 31 2018,Mercer,NJ,Passenger,0,1,1,18,19,5.26
 January 31 2020,Garfield,WA,Passenger,0,1,1,1320,1321,0.08
 December 31 2022,Lewis,WA,Truck,1,0,1,26251,26252,0.00
+<<<<<<< HEAD
+=======
+January 31 2024,Whatcom,WA,Passenger,3017,1076,4093,147685,151778,2.70
+June 30 2023,Montgomery,TX,Passenger,1,0,1,36,37,2.70
+October 31 2024,San Francisco,CA,Passenger,1,1,2,62,64,3.12
+October 31 2018,San Diego,CA,Passenger,10,3,13,2566,2579,0.50
+February 28 2018,Missoula,MT,Passenger,1,0,1,69,70,1.43
+May 31 2024,Island,WA,Passenger,1460,531,1991,60654,62645,3.18
+October 31 2022,Clark,NV,Passenger,10,4,14,623,637,2.20
+October 31 2022,San Diego,CA,Passenger,24,7,31,2511,2542,1.22
+June 30 2020,King,WA,Truck,5,1,6,182050,182056,0.00
+March 31 2019,Klickitat,WA,Passenger,31,31,62,15418,15480,0.40
+November 30 2024,Clark,NV,Passenger,8,2,10,431,441,2.27
+February 28 2022,Escambia,FL,Passenger,0,1,1,158,159,0.63
+September 30 2020,Henrico,VA,Passenger,0,1,1,20,21,4.76
+October 31 2024,Lee,AL,Passenger,1,0,1,12,13,7.69
+September 30 2020,Douglas,WA,Truck,0,0,0,12370,12370,0.00
+April 30 2023,Santa Clara,CA,Passenger,17,7,24,256,280,8.57
+January 31 2021,Utah,UT,Passenger,0,1,1,146,147,0.68
+October 31 2023,Mercer,NJ,Passenger,0,1,1,9,10,10.00
+May 31 2021,Rockingham,NH,Passenger,1,0,1,29,30,3.33
+April 30 2022,Clark,WA,Truck,3,0,3,83110,83113,0.00
+March 31 2025,Pima,AZ,Passenger,2,0,2,137,139,1.44
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 January 31 2022,Cowlitz,WA,Passenger,273,164,437,71231,71668,0.61
 May 31 2017,Lewis,WA,Passenger,49,35,84,55364,55448,0.15
 October 31 2019,Monroe,IL,Passenger,1,0,1,4,5,20.00
@@ -25892,6 +25985,7 @@ September 30 2022,Bristol,MA,Passenger,1,0,1,12,13,7.69
 June 30 2019,Nantucket,MA,Passenger,1,0,1,2,3,33.33
 December 31 2018,Essex,MA,Passenger,1,0,1,29,30,3.33
 November 30 2024,Hays,TX,Passenger,1,0,1,4,5,20.00
+<<<<<<< HEAD
 April 30 2020,Garfield,WA,Truck,0,0,0,966,966,0.00
 November 30 2024,Duval,FL,Passenger,2,1,3,200,203,1.48
 November 30 2020,Deschutes,OR,Passenger,2,0,2,151,153,1.31
@@ -25951,6 +26045,8 @@ April 30 2022,Clark,WA,Truck,3,0,3,83110,83113,0.00
 March 31 2025,Pima,AZ,Passenger,2,0,2,137,139,1.44
 February 28 2019,Skamania,WA,Truck,0,0,0,3992,3992,0.00
 January 31 2022,Essex,MA,Passenger,1,0,1,22,23,4.35
+=======
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 March 31 2023,Clallam,WA,Passenger,507,277,784,49145,49929,1.57
 April 30 2024,Montgomery,AL,Passenger,1,1,2,31,33,6.06
 April 30 2024,Thurston,WA,Passenger,4226,1508,5734,189174,194908,2.94
@@ -26253,9 +26349,12 @@ January 31 2018,DeKalb,GA,Passenger,1,0,1,87,88,1.14
 June 30 2022,Thurston,WA,Passenger,2175,1052,3227,193478,196705,1.64
 May 31 2019,Grays Harbor,WA,Passenger,73,84,157,47823,47980,0.33
 April 30 2024,Lincoln,WA,Truck,1,0,1,4794,4795,0.02
+<<<<<<< HEAD
 August 31 2023,Lexington,SC,Passenger,1,0,1,19,20,5.00
 April 30 2020,Lincoln,WA,Truck,0,0,0,4619,4619,0.00
 February 28 2025,Carroll,MD,Passenger,0,1,1,9,10,10.00
+=======
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 June 30 2022,Douglas,WA,Passenger,130,58,188,28473,28661,0.66
 December 31 2019,DuPage,IL,Passenger,3,0,3,67,70,4.29
 January 31 2024,Miami-Dade,FL,Passenger,4,0,4,74,78,5.13
@@ -26617,7 +26716,10 @@ January 31 2019,Washington,OR,Passenger,0,1,1,495,496,0.20
 December 31 2021,Honolulu,HI,Passenger,4,5,9,433,442,2.04
 August 31 2018,Montgomery,TX,Passenger,2,0,2,67,69,2.90
 November 30 2023,Klickitat,WA,Passenger,175,70,245,15055,15300,1.60
+<<<<<<< HEAD
 November 30 2020,Lewis,WA,Truck,0,0,0,26547,26547,0.00
+=======
+>>>>>>> 3488e012ed9b022b4712ecd79ad31db7eb820c28
 September 30 2020,Montgomery,TX,Passenger,1,0,1,56,57,1.75
 May 31 2023,Nassau,NY,Passenger,4,0,4,29,33,12.12
 December 31 2023,Placer,CA,Passenger,2,0,2,77,79,2.53
