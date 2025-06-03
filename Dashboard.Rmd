@@ -13,6 +13,7 @@ library(janitor)
 library(ggplot2)
 library(plotly)
 library(readr)
+library(dplyr)
 
 # Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
@@ -26,6 +27,20 @@ ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
 This dashboard visualizes trends in the adoption of electric vehicles (EVs) across Washington State.
 
 # Chart 1: BEV vs PHEV
+```{r load data, echo=FALSE}
+
+top_models <- ev_population %>%
+  count(Make, Model, sort = TRUE) %>%
+  slice_head(n = 10)
+
+ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
+  geom_bar(stat = "identity", fill = "steelblue") +
+  coord_flip() +
+  labs(title = "Top 10 EV Makes and Models in Washington State",
+       x = "Make and Model",
+       y = "Number of EVs") +
+  theme_minimal()
+```
 
 # Chart 2: Time series growth
 
