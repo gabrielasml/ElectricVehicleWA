@@ -69,3 +69,29 @@ ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
 
 # Chart 4:
 
+```{r ev_type_year, echo = FALSE}
+
+ev_type_year <- ev_population %>%
+  clean_names() %>%
+  filter(!is.na(model_year)) %>%
+  count(model_year, electric_vehicle_type)
+
+ggplot(ev_type_year, aes(x = model_year, y = n, fill = electric_vehicle_type)) +
+  geom_bar(stat = "identity", position = "stack") +
+  scale_fill_manual(
+    values = c(
+      "Battery Electric Vehicle (BEV)" = "#0072B2",
+      "Plug-in Hybrid Electric Vehicle (PHEV)" = "#D55E00"
+    )
+  ) +
+  labs(
+    title = "EV Adoption by Production Year and Type",
+    x = "Model Year",
+    y = "Number of Vehicles",
+    fill = "EV Type"
+  ) +
+  theme_minimal()
+
+```
+
+
