@@ -14,6 +14,7 @@ library(ggplot2)
 library(plotly)
 library(readr)
 library(dplyr)
+library(patchwork)
 
 # Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
@@ -33,16 +34,31 @@ top_models <- ev_population %>%
   count(Make, Model, sort = TRUE) %>%
   slice_head(n = 10)
 
-ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
+plot1 <- ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
   geom_bar(stat = "identity", fill = "steelblue") +
   coord_flip() +
   labs(title = "Top 10 EV Makes and Models in Washington State",
        x = "Make and Model",
        y = "Number of EVs") +
-  theme_minimal()
+  theme_minimal() +
+  theme(
+    panel.grid = element_blank(),
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
 ```
 
 ```{r chunk 1 part 2, echo=FALSE}
+
+# Count by EV type
+ev_type_summary <- ev_population %>%
+  count()
+
+plot2 <- ggplot(ev_type_summary, aes(x = "", y = n, fill = EV_Type)) +
+  geom_bar(stat = "identity", width = 1) +
+  coord_polar("y") +
+  labs(title = "EV Type Distribution in Washington State") +
+  theme_void()
 
 ```
 
@@ -53,14 +69,24 @@ ev_population <- ev_population %>%
   filter(`Model Year` >= 2009 & `Model Year` <= 2026)
 
 # Plot histogram
-ggplot(ev_population, aes(x = `Model Year`)) +
+plot3 <- ggplot(ev_population, aes(x = `Model Year`)) +
   geom_histogram(binwidth = 1, fill = "darkgreen", color = "white") +
   scale_x_continuous(breaks = 2009:2026) +
   labs(title = "Distribution of EV Production Years (2009–2026)",
        x = "Model Year",
        y = "Number of Vehicles") +
   theme_minimal() +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+  theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+  theme(
+    panel.grid = element_blank(),
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
+```
+
+```{r chunk 1 total, echo=FALSE}
+#plot1 + plot2 + plot3 + plot_layout(ncol = 1)
+plot1 + plot3 + plot_layout(ncol = 1)
 ```
 
 # Chart 2: Time series growth
@@ -84,11 +110,11 @@ ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
     panel.grid = element_blank(),
     plot.title = element_text(face = "bold", hjust = 0.5),
     axis.text.x = element_text(angle = 45, hjust = 1)
-  ) +
+  )
   
 ```
 
-# Chart 3:
+# Chart 3:http://127.0.0.1:26303/graphics/267fc9cf-8b75-47da-9b20-02033e994e81.png
 
 # Chart 4:
 
