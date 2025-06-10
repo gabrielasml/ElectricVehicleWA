@@ -15,6 +15,7 @@ library(plotly)
 library(readr)
 library(dplyr)
 library(patchwork)
+library(scales) 
 
 # Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
@@ -50,17 +51,26 @@ plot1 <- ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
 
 ```{r chunk 1 part 2, echo=FALSE}
 
-# Count by EV type
+# Count and compute share of EV types
 ev_type_summary <- ev_population %>%
-  count()
+  count(`Electric Vehicle Type`) %>%
+  mutate(Share = n / sum(n))
 
-plot2 <- ggplot(ev_type_summary, aes(x = "", y = n, fill = EV_Type)) +
-  geom_bar(stat = "identity", width = 1) +
-  coord_polar("y") +
-  labs(title = "EV Type Distribution in Washington State") +
-  theme_void()
+# Plot percentage bar chart
+ggplot(ev_type_summary, aes(x = "", y = Share, fill = `Electric Vehicle Type`)) +
+  geom_bar(stat = "identity", width = 0.5) +
+  scale_y_continuous(labels = percent_format()) +
+  labs(title = "Share of EV Types in Washington State",
+       x = NULL,
+       y = "Share of Vehicles") +
+  coord_flip() +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 0),
+        axis.text.y = element_blank(),
+        axis.ticks.y = element_blank())
 
 ```
+
 
 ```{r chunk 1 part 3, echo=FALSE}
 # Ensure Model Year is numeric
