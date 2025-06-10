@@ -38,13 +38,13 @@ CHART 4: This chart displays how electric vehicle adoption varies by production 
 
 When creating the dashboard we divided our roles and responsibilities in the following way:
 
-Leonardo - Project Manager: Oversees the timeline, coordinates team activities, and ensures objectives are met.
+Amrit - Project Manager: Oversees the timeline, coordinates team activities, and ensures objectives are met.
 
-Raphael - Data Analyst/Engineer: Handles data cleaning, analysis, and interpretation.
+Everyone - Data Analyst/Engineer: Handles data cleaning, analysis, and interpretation.
 
-Michelangelo - UX/UI Designer: Designs the dashboard interface for optimal user experience.
+Gabriela - UX/UI Designer: Designs the dashboard interface for optimal user experience.
 
-Donatello - Visualization Specialist: Supports static and interactive visualizations.
+Axel - Visualization Specialist: Supports static and interactive visualizations.
 
 *Edit this according to how you divided the work in your team, you can edit the roles list, delete some and add another roles.*
 
