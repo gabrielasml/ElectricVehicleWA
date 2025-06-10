@@ -37,7 +37,7 @@ top_models <- ev_population %>%
   slice_head(n = 10)
 
 plot1 <- ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
-  geom_bar(stat = "identity", fill = "steelblue") +
+  geom_bar(stat = "identity", fill = "darkgreen") +
   coord_flip() +
   labs(title = "Top 10 EV Makes and Models in Washington State",
        x = "Make and Model",
@@ -62,6 +62,8 @@ ev_type_summary <- ev_population %>%
 plot2 <- ggplot(ev_type_summary, aes(x = "", y = Share, fill = electric_vehicle_type)) +
   geom_bar(stat = "identity", width = 0.5) +
   scale_y_continuous(labels = percent_format()) +
+  scale_fill_manual(values = c("Battery Electric Vehicle (BEV)" = "darkgreen",
+                               "Plug-in Hybrid Electric Vehicle (PHEV)" = "green")) +
   labs(title = "Share of EV Types in Washington State",
        x = NULL,
        y = "Share of Vehicles") +
