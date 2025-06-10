@@ -53,11 +53,12 @@ plot1 <- ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
 
 # Count and compute share of EV types
 ev_type_summary <- ev_population %>%
-  count(`Electric Vehicle Type`) %>%
+  clean_names() %>%
+  count(electric_vehicle_type) %>%
   mutate(Share = n / sum(n))
 
 # Plot percentage bar chart
-ggplot(ev_type_summary, aes(x = "", y = Share, fill = `Electric Vehicle Type`)) +
+plot2 <- ggplot(ev_type_summary, aes(x = "", y = Share, fill = electric_vehicle_type)) +
   geom_bar(stat = "identity", width = 0.5) +
   scale_y_continuous(labels = percent_format()) +
   labs(title = "Share of EV Types in Washington State",
@@ -95,8 +96,7 @@ plot3 <- ggplot(ev_population, aes(x = `Model Year`)) +
 ```
 
 ```{r chunk 1 total, echo=FALSE}
-#plot1 + plot2 + plot3 + plot_layout(ncol = 1)
-plot1 + plot3 + plot_layout(ncol = 1)
+plot1 + plot2 + plot3 + plot_layout(ncol = 1)
 ```
 
 # Chart 2: Time series growth
