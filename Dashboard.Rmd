@@ -16,6 +16,7 @@ library(readr)
 library(dplyr)
 library(patchwork)
 library(scales) 
+library(shiny)
 
 # Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
@@ -95,9 +96,40 @@ plot3 <- ggplot(ev_population, aes(x = `Model Year`)) +
   )
 ```
 
-```{r chunk 1 total, echo=FALSE}
-plot1 + plot2 + plot3 + plot_layout(ncol = 1)
+```{r shiny dropdown menu, echo=FALSE}
+# Define UI
+ui <- fluidPage(
+  titlePanel("Electric Vehicle Analysis in Washington State"),
+  sidebarLayout(
+    sidebarPanel(
+      selectInput("chart_choice", "Choose a Chart:",
+                  choices = c("Top 10 Makes and Models" = "plot1",
+                              "EV Type Share" = "plot2",
+                              "Production Year Distribution" = "plot3"))
+    ),
+    mainPanel(
+      plotOutput("selected_plot", height = "600px")
+    )
+  )
+)
+
+# Define server logic
+server <- function(input, output) {
+  output$selected_plot <- renderPlot({
+    switch(input$chart_choice,
+           plot1 = plot1,
+           plot2 = plot2,
+           plot3 = plot3)
+  })
+}
+
+# Run the application 
+shinyApp(ui = ui, server = server)
 ```
+
+
+
+
 
 # Chart 2: Time series growth
 
