@@ -137,8 +137,6 @@ shinyApp(ui = ui, server = server)
 
 
 
-
-
 # Chart 2: Time series growth
 
 ```{r ev_growth, echo = FALSE}
@@ -164,7 +162,7 @@ ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
   
 ```
 
-# Chart 3:http://127.0.0.1:26303/graphics/267fc9cf-8b75-47da-9b20-02033e994e81.png
+# Chart 3:
 
 # Chart 4:
 
@@ -180,7 +178,7 @@ ggplot(ev_type_year, aes(x = model_year, y = n, fill = electric_vehicle_type)) +
   scale_fill_manual(
     values = c(
       "Battery Electric Vehicle (BEV)" = "#0072B2",
-      "Plug-in Hybrid Electric Vehicle (PHEV)" = "#D55E00"
+      "Plug-in Hybrid Electric Vehicle (PHEV)" = "darkgreen"
     )
   ) +
   labs(

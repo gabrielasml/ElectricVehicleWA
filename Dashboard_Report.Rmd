@@ -25,9 +25,9 @@ The current dashboard for the data visualization challenge project has been crea
 
 Out dashboard consists of 4 visualization charts. Here is the short description of each of these charts:
 
-CHART 1: This chart shows the growth in the number of electric vehicles registered in Washington State over time. By plotting monthly registration data, we can see a steady increase in EV adoption, reflecting statewide trends and policy efforts. The chart uses a line with data points to clearly highlight changes across time. This chart has been primarily created by Gabriela.
+CHART 1:This chart has been primarily created by Gabriela.
 
-CHART 2: DESCRIPTION HERE. This chart has been primarily created by Amrit.
+CHART 2: This chart shows the growth in the number of electric vehicles registered in Washington State over time. By plotting monthly registration data, we can see a steady increase in EV adoption, reflecting statewide trends and policy efforts. The chart uses a line with data points to clearly highlight changes across time. This chart has been primarily created by Amrit.
 
 CHART 3: DESCRIPTION HERE. This chart has been primarily created by Gabriela.
 
