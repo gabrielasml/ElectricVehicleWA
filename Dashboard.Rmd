@@ -27,7 +27,7 @@ ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
 This dashboard visualizes trends in the adoption of electric vehicles (EVs) across Washington State.
 
 # Chart 1: BEV vs PHEV
-```{r load data, echo=FALSE}
+```{r chunk 1 part 1, echo=FALSE}
 
 top_models <- ev_population %>%
   count(Make, Model, sort = TRUE) %>%
@@ -40,6 +40,27 @@ ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
        x = "Make and Model",
        y = "Number of EVs") +
   theme_minimal()
+```
+
+```{r chunk 1 part 2, echo=FALSE}
+
+```
+
+```{r chunk 1 part 3, echo=FALSE}
+# Ensure Model Year is numeric
+ev_population <- ev_population %>%
+  mutate(`Model Year` = as.numeric(`Model Year`))  %>%
+  filter(`Model Year` >= 2009 & `Model Year` <= 2026)
+
+# Plot histogram
+ggplot(ev_population, aes(x = `Model Year`)) +
+  geom_histogram(binwidth = 1, fill = "darkgreen", color = "white") +
+  scale_x_continuous(breaks = 2009:2026) +
+  labs(title = "Distribution of EV Production Years (2009–2026)",
+       x = "Model Year",
+       y = "Number of Vehicles") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
 ```
 
 # Chart 2: Time series growth
@@ -63,7 +84,8 @@ ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
     panel.grid = element_blank(),
     plot.title = element_text(face = "bold", hjust = 0.5),
     axis.text.x = element_text(angle = 45, hjust = 1)
-  )
+  ) +
+  
 ```
 
 # Chart 3:
