@@ -89,8 +89,8 @@ ev_population <- ev_population %>%
 # Plot histogram
 plot3 <- ggplot(ev_population, aes(x = `Model Year`)) +
   geom_histogram(binwidth = 1, fill = "darkgreen", color = "white") +
-  scale_x_continuous(breaks = 2009:2026) +
-  labs(title = "Distribution of EV Production Years (2009–2026)",
+  scale_x_continuous(breaks = 2010:2025) +
+  labs(title = "Distribution of EV Production Years (2010–2025)",
        x = "Model Year",
        y = "Number of Vehicles") +
   theme_minimal() +
