@@ -108,7 +108,7 @@ ui <- fluidPage(
                               "Production Year Distribution" = "plot3"))
     ),
     mainPanel(
-      plotOutput("selected_plot", height = "600px")
+      plotOutput("selected_plot", height = "300px")
     )
   )
 )
