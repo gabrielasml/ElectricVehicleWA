@@ -37,11 +37,12 @@ top_models <- ev_population %>%
   slice_head(n = 10)
 
 plot1 <- ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
-  geom_bar(stat = "identity", fill = "darkgreen") +
+  geom_bar(stat = "identity", fill = "deepskyblue3") +
   coord_flip() +
   labs(title = "Top 10 EV Makes and Models in Washington State",
        x = "Make and Model",
        y = "Number of EVs") +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale())) +
   theme_minimal() +
   theme(
     panel.grid = element_blank(),
@@ -62,8 +63,8 @@ ev_type_summary <- ev_population %>%
 plot2 <- ggplot(ev_type_summary, aes(x = "", y = Share, fill = electric_vehicle_type)) +
   geom_bar(stat = "identity", width = 0.5) +
   scale_y_continuous(labels = percent_format()) +
-  scale_fill_manual(values = c("Battery Electric Vehicle (BEV)" = "darkgreen",
-                               "Plug-in Hybrid Electric Vehicle (PHEV)" = "green")) +
+  scale_fill_manual(values = c("Battery Electric Vehicle (BEV)" = "darkseagreen",
+                               "Plug-in Hybrid Electric Vehicle (PHEV)" = "deepskyblue3")) +
   labs(title = "Share of EV Types in Washington State",
        x = NULL,
        y = "Share of Vehicles") +
@@ -90,8 +91,9 @@ ev_population <- ev_population %>%
 
 # Plot histogram
 plot3 <- ggplot(ev_population, aes(x = `Model Year`)) +
-  geom_histogram(binwidth = 1, fill = "darkgreen", color = "white") +
+  geom_histogram(binwidth = 1, fill = "darkseagreen", color = "white") +
   scale_x_continuous(breaks = 2010:2025) +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale())) +
   labs(title = "Distribution of EV Production Years (2010–2025)",
        x = "Model Year",
        y = "Number of Vehicles") +
