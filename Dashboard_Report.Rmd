@@ -46,8 +46,6 @@ Gabriela - UX/UI Designer: Designs the dashboard interface for optimal user expe
 
 Axel - Visualization Specialist: Supports static and interactive visualizations.
 
-*Edit this according to how you divided the work in your team, you can edit the roles list, delete some and add another roles.*
-
 
 ## Documentation of the Statistical Analysis
 
