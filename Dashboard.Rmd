@@ -160,7 +160,7 @@ ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
   
 ```
 
-# Chart 3:http://127.0.0.1:26303/graphics/267fc9cf-8b75-47da-9b20-02033e994e81.png
+# Chart 3:
 
 # Chart 4:
 
