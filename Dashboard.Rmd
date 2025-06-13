@@ -17,6 +17,7 @@ library(dplyr)
 library(patchwork)
 library(scales) 
 library(shiny)
+library(tigris)
 
 # Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
@@ -166,6 +167,17 @@ ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
 
 # Chart 3:
 
+```{r choropleth map, echo = FALSE}
+
+sales_count <- ev_population %>%
+  group_by(County) %>%
+  summarise(Sales = n())
+
+wa_counties <- counties(state = "WA", cb = TRUE, year = 2020)
+wa_data <- left_join(wa_counties, sales_count, by = c("NAME" = "County"))
+
+ggplot(wa_data) + geom_sf(aes(fill = Sales)) + labs(title = "Car Sales by County Washington State", fill = "EV Sales") + scale_fill_gradient(low = "lightblue", high = "green") + theme(panel.grid = element_blank(), panel.background = element_rect(fill = 'white'))
+```
 # Chart 4:
 
 ```{r ev_type_year, echo = FALSE}
