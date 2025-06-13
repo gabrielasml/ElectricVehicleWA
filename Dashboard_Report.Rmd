@@ -38,7 +38,7 @@ CHART 4: This chart displays how electric vehicle adoption varies by production 
 
 When creating the dashboard we divided our roles and responsibilities in the following way:
 
-<<<<<<< HEAD
+
 AMRIT KAUR: 
 
 GABRIELA MARROQUIN:
@@ -54,8 +54,6 @@ Everyone - Data Analyst/Engineer: Handles data cleaning, analysis, and interpret
 Gabriela - UX/UI Designer: Designs the dashboard interface for optimal user experience.
 
 Axel - Visualization Specialist: Supports static and interactive visualizations.
->>>>>>> fadfdbb74b2bbca257b1fd72887ffe498d5f6dbf
-
 
 ## Documentation of the Statistical Analysis
 
