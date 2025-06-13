@@ -65,6 +65,11 @@ Axel - Visualization Specialist: Supports static and interactive visualizations.
 - Data cleaning (e.g., handling NA values, standardizing column names with `janitor::clean_names`)
 - Feature engineering (e.g., categorizing EV types, grouping by county)
 - Use of `dplyr`, `lubridate`, and `scales` for transformations and formatting
+- `dplyr` was used for data manipulation tasks such as filtering, counting, mutating, and selecting the top rows.
+- `patchwork`: Allows combining multiple ggplot charts into one layout.
+- `scales`: Formats axis labels, such as turning large numbers into short forms used to convert 10,000 into 10K and to convert values to percentages.
+- `shiny`: Builds the interactive web application, enabling user input through dropdowns and dynamic plot rendering.
+
 
 ## Summary of Key Achievements and Main Challenges
 
@@ -77,6 +82,9 @@ Achievements
 Main challenges
 - Choosing appropriate visual encodings for a general audience.
 - Collaborating for the project on github.
+- Making sure the dashboard was interactive.
+- Implementing and UI using the functions from Shiny App.
+- Making sure to use the variables inside the columns from the database and manipulating that data.
 
 # References List
 
