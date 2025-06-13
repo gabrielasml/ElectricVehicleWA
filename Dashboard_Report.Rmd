@@ -47,9 +47,20 @@ Gabriela - UX/UI Designer: Designs the dashboard interface for optimal user expe
 Axel - Visualization Specialist: Supports static and interactive visualizations.
 
 ## Documentation of the Statistical Analysis
+- Data cleaning (e.g., handling NA values, standardizing column names with `janitor::clean_names`)
+- Feature engineering (e.g., categorizing EV types, grouping by county)
+- Use of `dplyr`, `lubridate`, and `scales` for transformations and formatting
 
 ## Summary of Key Achievements and Main Challenges
+Achievements
+- Developed a functional interactive Shiny dashboard.
+- Integrated multiple complex datasets effectively.
+- Created visually compelling and informative charts.
+- Collaborated well and met project deadlines.
 
+Main challenges
+- Choosing appropriate visual encodings for a general audience.
+- Collaborating for the project on github.
 
 # References List
 
