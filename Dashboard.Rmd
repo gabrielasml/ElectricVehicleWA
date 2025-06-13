@@ -23,6 +23,7 @@ library(tigris)
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
 ev_county <-read_csv("Electric_Vehicle_Population_Size_History_By_County.csv")
 ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
+wa_counties <- counties(state = "WA", cb = TRUE, year = 2020)
 
 ```
 
@@ -170,7 +171,6 @@ sales_count <- ev_population %>%
   group_by(County) %>%
   summarise(Sales = n())
 
-wa_counties <- counties(state = "WA", cb = TRUE, year = 2020)
 wa_data <- left_join(wa_counties, sales_count, by = c("NAME" = "County"))
 
 ggplot(wa_data) + geom_sf(aes(fill = Sales)) + labs(title = "Car Sales by County Washington State", fill = "EV Sales") + scale_fill_gradient(low = "lightblue", high = "green") + theme(panel.grid = element_blank(), panel.background = element_rect(fill = 'white'))
