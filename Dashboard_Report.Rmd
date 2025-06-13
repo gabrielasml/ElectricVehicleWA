@@ -41,8 +41,7 @@ The Shiny app provides an interactive platform for users to explore electric veh
 CHART 2: This chart has been primarily created by Amrit Kaur.
 This chart shows the growth in the number of electric vehicles registered in Washington State over time. By plotting monthly registration data, we can see a steady increase in EV adoption, reflecting statewide trends and policy efforts. The chart uses a line with data points to clearly highlight changes across time. This chart has been primarily created by Amrit.
 
-CHART 3: This chart has been primarily created by Axel.
-DESCRIPTION HERE. 
+CHART 3: This chart maps EV sales by county in Washington state. We see a concentration of sales centered around King County indicating a correlation between population density and EV adoption. This map uses a gradient of colors to indicate number of sales, where green shows great concentration and light blue lesser. This chart has primarily been created by Axel.
 
 CHART 4: This chart has been primarily created by Amrit Kaur.
 This chart displays how electric vehicle adoption varies by production year and vehicle type (Battery Electric Vehicle vs. Plug-in Hybrid). It reveals trends in consumer preference and technological shifts, with more recent years showing increased BEV registrations. A stacked bar format allows easy comparison across years and EV types. This chart has been primarily created by Amrit.
