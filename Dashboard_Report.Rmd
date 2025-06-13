@@ -25,13 +25,27 @@ The current dashboard for the data visualization challenge project has been crea
 
 Out dashboard consists of 4 visualization charts. Here is the short description of each of these charts:
 
-CHART 1:This chart has been primarily created by Gabriela Marroquin.
+CHART 1: This chart has been primarily created by Gabriela Marroquin.
+Top 10 EV Makes and Models in Washington State
+This horizontal bar chart presents the ten most commonly registered electric vehicle make and model combinations in Washington State. 
 
-CHART 2: This chart shows the growth in the number of electric vehicles registered in Washington State over time. By plotting monthly registration data, we can see a steady increase in EV adoption, reflecting statewide trends and policy efforts. The chart uses a line with data points to clearly highlight changes across time. This chart has been primarily created by Amrit.
+Share of EV Types in Washington State
+This bar chart provides a clear visual breakdown of the share of electric vehicle types, specifically comparing Battery Electric Vehicles (BEVs) and Plug-in Hybrid Electric Vehicles (PHEVs). 
 
-CHART 3: DESCRIPTION HERE. This chart has been primarily created by Axel.
+Distribution of EV Production Years (2010–2025)
+The histogram illustrates the distribution of electric vehicle production years among registered EVs in Washington, ranging from 2010 to 2025. 
 
-CHART 4: This chart displays how electric vehicle adoption varies by production year and vehicle type (Battery Electric Vehicle vs. Plug-in Hybrid). It reveals trends in consumer preference and technological shifts, with more recent years showing increased BEV registrations. A stacked bar format allows easy comparison across years and EV types. This chart has been primarily created by Amrit.
+Shiny App User Interface and Functionality
+The Shiny app provides an interactive platform for users to explore electric vehicle trends in Washington State through a clean and user-friendly interface. The layout features a dropdown menu labeled “Choose a Chart,” allowing users to toggle between three visualizations: the Top 10 EV Makes and Models, the Share of EV Types, and the Distribution of EV Production Years. 
+
+CHART 2: This chart has been primarily created by Amrit Kaur.
+This chart shows the growth in the number of electric vehicles registered in Washington State over time. By plotting monthly registration data, we can see a steady increase in EV adoption, reflecting statewide trends and policy efforts. The chart uses a line with data points to clearly highlight changes across time. This chart has been primarily created by Amrit.
+
+CHART 3: This chart has been primarily created by Axel.
+DESCRIPTION HERE. 
+
+CHART 4: This chart has been primarily created by Amrit Kaur.
+This chart displays how electric vehicle adoption varies by production year and vehicle type (Battery Electric Vehicle vs. Plug-in Hybrid). It reveals trends in consumer preference and technological shifts, with more recent years showing increased BEV registrations. A stacked bar format allows easy comparison across years and EV types. This chart has been primarily created by Amrit.
 
 
 ## Team Roles
@@ -47,11 +61,13 @@ Gabriela - UX/UI Designer: Designs the dashboard interface for optimal user expe
 Axel - Visualization Specialist: Supports static and interactive visualizations.
 
 ## Documentation of the Statistical Analysis
+
 - Data cleaning (e.g., handling NA values, standardizing column names with `janitor::clean_names`)
 - Feature engineering (e.g., categorizing EV types, grouping by county)
 - Use of `dplyr`, `lubridate`, and `scales` for transformations and formatting
 
 ## Summary of Key Achievements and Main Challenges
+
 Achievements
 - Developed a functional interactive Shiny dashboard.
 - Integrated multiple complex datasets effectively.
