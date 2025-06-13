@@ -138,8 +138,6 @@ server <- function(input, output) {
 shinyApp(ui = ui, server = server)
 ```
 
-
-
 # Chart 2: Time series growth
 
 ```{r ev_growth, echo = FALSE}
