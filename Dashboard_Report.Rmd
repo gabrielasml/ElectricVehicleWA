@@ -38,6 +38,7 @@ CHART 4: This chart displays how electric vehicle adoption varies by production 
 
 When creating the dashboard we divided our roles and responsibilities in the following way:
 
+<<<<<<< HEAD
 AMRIT KAUR: 
 
 GABRIELA MARROQUIN:
@@ -46,6 +47,8 @@ AXEL MADSEN:
 
 *Edit this according to how you divided the work in your team, you can edit the roles list, delete some and add another roles.*
 =======
+=======
+>>>>>>> 3e227ad99637bbe48485a7f27a8d39f7994b48ff
 Amrit - Project Manager: Oversees the timeline, coordinates team activities, and ensures objectives are met.
 
 Everyone - Data Analyst/Engineer: Handles data cleaning, analysis, and interpretation.
@@ -55,8 +58,20 @@ Gabriela - UX/UI Designer: Designs the dashboard interface for optimal user expe
 Axel - Visualization Specialist: Supports static and interactive visualizations.
 
 ## Documentation of the Statistical Analysis
+- Data cleaning (e.g., handling NA values, standardizing column names with `janitor::clean_names`)
+- Feature engineering (e.g., categorizing EV types, grouping by county)
+- Use of `dplyr`, `lubridate`, and `scales` for transformations and formatting
 
 ## Summary of Key Achievements and Main Challenges
+Achievements
+- Developed a functional interactive Shiny dashboard.
+- Integrated multiple complex datasets effectively.
+- Created visually compelling and informative charts.
+- Collaborated well and met project deadlines.
+
+Main challenges
+- Choosing appropriate visual encodings for a general audience.
+- Collaborating for the project on github.
 
 # References List
 
