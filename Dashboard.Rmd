@@ -150,7 +150,7 @@ ev_time <- ev_size_history %>%
 
 ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
   geom_line(color = "deepskyblue3", linewidth = 1.2) +
-  scale_y_continuous(labels = scales::comma) +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale())) +
   labs(
     title = "Growth of Electric Vehicles Over Time",
     x = "Year",
@@ -162,7 +162,6 @@ ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
     plot.title = element_text(face = "bold", hjust = 0.5),
     axis.text.x = element_text(angle = 45, hjust = 1)
   )
-  
 ```
 
 # Chart 3:
@@ -189,6 +188,7 @@ ev_type_year <- ev_population %>%
 
 ggplot(ev_type_year, aes(x = model_year, y = n, fill = electric_vehicle_type)) +
   geom_bar(stat = "identity", position = "stack") +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale()))+
   scale_fill_manual(
     values = c(
       "Battery Electric Vehicle (BEV)" = "deepskyblue3",
