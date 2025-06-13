@@ -18,6 +18,7 @@ library(patchwork)
 library(scales) 
 library(shiny)
 library(tigris)
+library(sf)
 
 # Load data
 ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
@@ -177,6 +178,7 @@ wa_counties <- counties(state = "WA", cb = TRUE, year = 2020)
 wa_data <- left_join(wa_counties, sales_count, by = c("NAME" = "County"))
 
 ggplot(wa_data) + geom_sf(aes(fill = Sales)) + labs(title = "Car Sales by County Washington State", fill = "EV Sales") + scale_fill_gradient(low = "lightblue", high = "green") + theme(panel.grid = element_blank(), panel.background = element_rect(fill = 'white'))
+
 ```
 # Chart 4:
 

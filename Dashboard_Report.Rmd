@@ -38,7 +38,6 @@ CHART 4: This chart displays how electric vehicle adoption varies by production 
 
 When creating the dashboard we divided our roles and responsibilities in the following way:
 
-
 AMRIT KAUR: 
 
 GABRIELA MARROQUIN:
