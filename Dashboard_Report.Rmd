@@ -38,17 +38,6 @@ CHART 4: This chart displays how electric vehicle adoption varies by production 
 
 When creating the dashboard we divided our roles and responsibilities in the following way:
 
-<<<<<<< HEAD
-AMRIT KAUR: 
-
-GABRIELA MARROQUIN:
-
-AXEL MADSEN:
-
-*Edit this according to how you divided the work in your team, you can edit the roles list, delete some and add another roles.*
-=======
-=======
->>>>>>> 3e227ad99637bbe48485a7f27a8d39f7994b48ff
 Amrit - Project Manager: Oversees the timeline, coordinates team activities, and ensures objectives are met.
 
 Everyone - Data Analyst/Engineer: Handles data cleaning, analysis, and interpretation.
