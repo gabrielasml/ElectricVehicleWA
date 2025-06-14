@@ -61,13 +61,14 @@ Axel - Visualization Specialist: Supports static and interactive visualizations.
 
 ## Documentation of the Statistical Analysis
 
-- Data cleaning (e.g., handling NA values, standardizing column names with `janitor::clean_names`)
-- Feature engineering (e.g., categorizing EV types, grouping by county)
-- Use of `dplyr`, `lubridate`, and `scales` for transformations and formatting
-- `dplyr` was used for data manipulation tasks such as filtering, counting, mutating, and selecting the top rows.
-- `patchwork`: Allows combining multiple ggplot charts into one layout.
-- `scales`: Formats axis labels, such as turning large numbers into short forms used to convert 10,000 into 10K and to convert values to percentages.
-- `shiny`: Builds the interactive web application, enabling user input through dropdowns and dynamic plot rendering.
+This dashboard applies descriptive statistical methods to explore electric vehicle (EV) trends across This dashboard uses descriptive statistics to explore trends in EV adoption across Washington State. We started by counting the most popular make and model combinations, visualizing them with a horizontal bar chart. EV type shares were calculated as proportions of total vehicles, then shown in a percentage bar chart. The distribution of EVs by production year was analyzed using a histogram, focusing on models from 2009 to 2026.
+
+To track EV growth over time, we created a time series plot using monthly registration data. This interactive chart uses hover labels to display exact counts. For geographic analysis, we built a choropleth map by joining county-level EV registration counts with shapefiles from the tigris package. Lastly, a stacked bar chart was used to compare BEV and PHEV registrations across years, revealing changes in adoption patterns.
+
+Data cleaning was performed using janitor and dplyr to ensure consistency, standardize column names, and remove missing values. lubridate helped parse and format dates. The scales package was used to format large numbers (e.g., 10,000 to 10K) and percentages. The patchwork package was used for combining plots when needed. Finally, interactivity was added using shiny and plotly.
+
+This analysis is purely descriptive. Our goal was to present trends in an accessible and visually engaging way, rather than making predictions or conducting inferential tests.
+
 
 
 ## Summary of Key Achievements and Main Challenges
@@ -84,6 +85,7 @@ Main challenges
 - Making sure the dashboard was interactive.
 - Implementing and UI using the functions from Shiny App.
 - Making sure to use the variables inside the columns from the database and manipulating that data.
+- Ensuring hover-based interactivity worked smoothly with plotly.
 
 # References List
 
