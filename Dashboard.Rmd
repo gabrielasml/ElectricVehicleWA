@@ -24,7 +24,6 @@ ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
 ev_county <-read_csv("Electric_Vehicle_Population_Size_History_By_County.csv")
 ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
 wa_counties <- counties(state = "WA", cb = TRUE, year = 2020)
-
 ```
 
 ## Overview
@@ -147,20 +146,26 @@ ev_time <- ev_size_history %>%
   clean_names() %>%
   mutate(date = mdy(date))
 
-ggplot(ev_time, aes(x = date, y = electric_vehicle_ev_total)) +
-  geom_line(color = "deepskyblue3", linewidth = 1.2) +
-  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale())) +
-  labs(
-    title = "Growth of Electric Vehicles Over Time",
-    x = "Year",
-    y = "Total EVs"
-  ) +
-  theme_minimal(base_size = 14) +
-  theme(
-    panel.grid = element_blank(),
-    plot.title = element_text(face = "bold", hjust = 0.5),
-    axis.text.x = element_text(angle = 45, hjust = 1)
-  )
+# Use plot_ly directly instead of ggplotly
+plot_ly(
+  data = ev_time,
+  x = ~date,
+  y = ~electric_vehicle_ev_total,
+  type = 'scatter',
+  mode = 'lines',
+  line = list(color = 'deepskyblue3', width = 2),
+  hoverinfo = 'text',
+  text = ~paste0("Date: ", format(date, "%b %Y"),
+                 "<br>Total EVs: ", format(electric_vehicle_ev_total, big.mark = ","))
+) %>%
+  layout(
+    title = list(text = "Growth of Electric Vehicles Over Time", x = 0.5),
+    xaxis = list(title = "Year", showgrid = FALSE),
+    yaxis = list(title = "Total EVs", showgrid = FALSE),
+    showlegend = FALSE
+  ) %>%
+  config(displayModeBar = FALSE)  # disables zoom/pan tools
+  
 ```
 
 # Chart 3:
