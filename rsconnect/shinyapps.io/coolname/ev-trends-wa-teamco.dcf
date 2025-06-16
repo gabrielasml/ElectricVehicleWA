@@ -1,0 +1,10 @@
+name: ev-trends-wa-teamco
+title:
+username: coolname
+account: coolname
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14934405
+bundleId: 10454819
+url: https://coolname.shinyapps.io/ev-trends-wa-teamco/
+version: 1

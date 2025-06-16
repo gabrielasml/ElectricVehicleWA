@@ -1,0 +1,212 @@
+---
+title: "Dasboard"
+author: "Amrit Kaur, Gabriela Marroquin, Axel Madsen"
+date: "2025-05-21"
+output: html_document
+runtime: shiny
+---
+
+```{r setup, include=FALSE}
+library(tidyverse)
+library(lubridate)
+library(janitor)
+library(ggplot2)
+library(plotly)
+library(readr)
+library(dplyr)
+library(patchwork)
+library(scales) 
+library(shiny)
+library(tigris)
+
+# Load data
+ev_population <- read_csv("Electric_Vehicle_Population_Data.csv")
+ev_county <-read_csv("Electric_Vehicle_Population_Size_History_By_County.csv")
+ev_size_history <-read_csv("Electric_Vehicle_Population_Size_History.csv")
+wa_counties <- counties(state = "WA", cb = TRUE, year = 2020)
+```
+
+## Overview
+
+This dashboard visualizes trends in the adoption of electric vehicles (EVs) across Washington State.
+
+# Chart 1: BEV vs PHEV
+```{r chunk 1 part 1, echo=FALSE}
+
+top_models <- ev_population %>%
+  count(Make, Model, sort = TRUE) %>%
+  slice_head(n = 10)
+
+plot1 <- ggplot(top_models, aes(x = reorder(paste(Make, Model), n), y = n)) +
+  geom_bar(stat = "identity", fill = "deepskyblue3") +
+  coord_flip() +
+  labs(title = "Top 10 EV Makes and Models in Washington State",
+       x = "Make and Model",
+       y = "Number of EVs") +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale())) +
+  theme_minimal() +
+  theme(
+    panel.grid = element_blank(),
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
+```
+
+```{r chunk 1 part 2, echo=FALSE}
+
+# Count and compute share of EV types
+ev_type_summary <- ev_population %>%
+  clean_names() %>%
+  count(electric_vehicle_type) %>%
+  mutate(Share = n / sum(n))
+
+# Plot percentage bar chart
+plot2 <- ggplot(ev_type_summary, aes(x = "", y = Share, fill = electric_vehicle_type)) +
+  geom_bar(stat = "identity", width = 0.5) +
+  scale_y_continuous(labels = percent_format()) +
+  scale_fill_manual(values = c("Battery Electric Vehicle (BEV)" = "darkseagreen",
+                               "Plug-in Hybrid Electric Vehicle (PHEV)" = "deepskyblue3")) +
+  labs(title = "Share of EV Types in Washington State",
+       x = NULL,
+       y = "Share of Vehicles") +
+  coord_flip() +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 0),
+        axis.text.y = element_blank(),
+        axis.ticks.y = element_blank()) +
+  theme(
+    panel.grid = element_blank(),
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
+  
+
+```
+
+
+```{r chunk 1 part 3, echo=FALSE}
+# Ensure Model Year is numeric
+ev_population <- ev_population %>%
+  mutate(`Model Year` = as.numeric(`Model Year`))  %>%
+  filter(`Model Year` >= 2009 & `Model Year` <= 2026)
+
+# Plot histogram
+plot3 <- ggplot(ev_population, aes(x = `Model Year`)) +
+  geom_histogram(binwidth = 1, fill = "darkseagreen", color = "white") +
+  scale_x_continuous(breaks = 2010:2025) +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale())) +
+  labs(title = "Distribution of EV Production Years (2010–2025)",
+       x = "Model Year",
+       y = "Number of Vehicles") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+  theme(
+    panel.grid = element_blank(),
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
+```
+
+```{r shiny dropdown menu, echo=FALSE}
+# Define UI
+ui <- fluidPage(
+  titlePanel("Electric Vehicle Analysis in Washington State"),
+  sidebarLayout(
+    sidebarPanel(
+      selectInput("chart_choice", "Choose a Chart:",
+                  choices = c("Top 10 Makes and Models" = "plot1",
+                              "EV Type Share" = "plot2",
+                              "Production Year Distribution" = "plot3"))
+    ),
+    mainPanel(
+      plotOutput("selected_plot", height = "300px")
+    )
+  )
+)
+
+# Define server logic
+server <- function(input, output) {
+  output$selected_plot <- renderPlot({
+    switch(input$chart_choice,
+           plot1 = plot1,
+           plot2 = plot2,
+           plot3 = plot3)
+  })
+}
+
+# Run the application 
+shinyApp(ui = ui, server = server)
+```
+
+# Chart 2: Time series growth
+
+```{r ev_growth, echo = FALSE}
+
+ev_time <- ev_size_history %>%
+  clean_names() %>%
+  mutate(date = mdy(date))
+
+# Use plot_ly directly instead of ggplotly
+plot_ly(
+  data = ev_time,
+  x = ~date,
+  y = ~electric_vehicle_ev_total,
+  type = 'scatter',
+  mode = 'lines',
+  line = list(color = 'deepskyblue3', width = 2),
+  hoverinfo = 'text',
+  text = ~paste0("Date: ", format(date, "%b %Y"),
+                 "<br>Total EVs: ", format(electric_vehicle_ev_total, big.mark = ","))
+) %>%
+  layout(
+    title = list(text = "Growth of Electric Vehicles Over Time", x = 0.5),
+    xaxis = list(title = "Year", showgrid = FALSE),
+    yaxis = list(title = "Total EVs", showgrid = FALSE),
+    showlegend = FALSE
+  ) %>%
+  config(displayModeBar = FALSE)  # disables zoom/pan tools
+  
+```
+
+# Chart 3:
+
+```{r choropleth map, echo = FALSE}
+
+sales_count <- ev_population %>%
+  group_by(County) %>%
+  summarise(Sales = n())
+
+wa_data <- left_join(wa_counties, sales_count, by = c("NAME" = "County"))
+
+ggplot(wa_data) + geom_sf(aes(fill = Sales)) + labs(title = "Car Sales by County Washington State", fill = "EV Sales") + scale_fill_gradient(low = "lightblue", high = "green") + theme(panel.grid = element_blank(), panel.background = element_rect(fill = 'white'))
+```
+# Chart 4:
+
+```{r ev_type_year, echo = FALSE}
+
+ev_type_year <- ev_population %>%
+  clean_names() %>%
+  filter(!is.na(model_year)) %>%
+  count(model_year, electric_vehicle_type)
+
+ggplot(ev_type_year, aes(x = model_year, y = n, fill = electric_vehicle_type)) +
+  geom_bar(stat = "identity", position = "stack") +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale()))+
+  scale_fill_manual(
+    values = c(
+      "Battery Electric Vehicle (BEV)" = "deepskyblue3",
+      "Plug-in Hybrid Electric Vehicle (PHEV)" = "darkseagreen"
+    )
+  ) +
+  labs(
+    title = "EV Adoption by Production Year and Type",
+    x = "Model Year",
+    y = "Number of Vehicles",
+    fill = "EV Type"
+  ) +
+  theme_minimal() +
+  theme(panel.grid = element_blank())
+
+```
+
+
